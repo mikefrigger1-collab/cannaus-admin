@@ -1,0 +1,11 @@
+{
+  "name": "cannaus-admin",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "directus start",
+    "build": "echo 'Build complete'"
+  },
+  "dependencies": {
+    "directus": "^11.1.1"
+  }
+}
